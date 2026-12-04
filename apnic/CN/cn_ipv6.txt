@@ -1,4 +1,4 @@
-# Generated on: 2026-12-04 01:52:02 CST
+# Generated on: 2026-12-05 06:59:20 CST
 # Source: APNIC delegated-apnic-latest
 # Maintainer: GitHub Actions
 2001:250::/35
@@ -807,6 +807,7 @@
 2402:8380::/32
 2402:8420::/32
 2402:85c0::/32
+2402:8660::/32
 2402:8800::/32
 2402:8840::/32
 2402:8900::/32
