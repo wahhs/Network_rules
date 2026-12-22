@@ -1,5 +1,5 @@
 # MikroTik RouterOS Script for CN_IPv6_List
-# Generated on: 2026-12-22 06:50:33 CST
+# Generated on: 2026-12-23 05:14:48 CST
 # Source: APNIC delegated-apnic-latest (CN IPv6)
 # Note: This script will first remove ALL entries from 'CN_IPv6_List'
 #       and then add new entries. Use with caution.
@@ -2018,6 +2018,9 @@ add list="CN_IPv6_List" address="2408:6000::/24"
 add list="CN_IPv6_List" address="2408:8000::/22"
 add list="CN_IPv6_List" address="2408:8400::/22"
 add list="CN_IPv6_List" address="2408:8800::/21"
+add list="CN_IPv6_List" address="2408:9000::/20"
+add list="CN_IPv6_List" address="2408:a000::/19"
+add list="CN_IPv6_List" address="2408:c000::/18"
 add list="CN_IPv6_List" address="2409:1000::/20"
 add list="CN_IPv6_List" address="2409:2000::/21"
 add list="CN_IPv6_List" address="2409:6000::/20"
