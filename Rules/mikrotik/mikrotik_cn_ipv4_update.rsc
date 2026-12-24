@@ -1,5 +1,5 @@
 # MikroTik RouterOS Script for CN_IPv4_List
-# Generated on: 2026-12-24 05:05:07 CST
+# Generated on: 2026-12-25 05:02:02 CST
 # Source: APNIC delegated-apnic-latest (CN IPv4)
 # Note: This script will first remove ALL entries from 'CN_IPv4_List'
 #       and then add new entries. Use with caution.
@@ -5236,7 +5236,12 @@ add list="CN_IPv4_List" address="111.224.0.0/14"
 add list="CN_IPv4_List" address="111.228.0.0/14"
 add list="CN_IPv4_List" address="111.235.96.0/19"
 add list="CN_IPv4_List" address="111.235.156.0/22"
-add list="CN_IPv4_List" address="111.235.160.0/19"
+add list="CN_IPv4_List" address="111.235.160.0/21"
+add list="CN_IPv4_List" address="111.235.168.0/22"
+add list="CN_IPv4_List" address="111.235.172.0/23"
+add list="CN_IPv4_List" address="111.235.174.0/24"
+add list="CN_IPv4_List" address="111.235.175.0/24"
+add list="CN_IPv4_List" address="111.235.176.0/20"
 add list="CN_IPv4_List" address="112.0.0.0/10"
 add list="CN_IPv4_List" address="112.64.0.0/15"
 add list="CN_IPv4_List" address="112.66.0.0/15"
